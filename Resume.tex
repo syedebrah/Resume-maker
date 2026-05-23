@@ -1,0 +1,225 @@
+\documentclass[letterpaper,10pt]{article}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage[
+  left=0.5in,
+  right=0.5in,
+  top=0.4in,
+  bottom=0.4in,
+]{geometry}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+\setlength{\footskip}{4pt}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-2pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-3pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item{
+    {#1 \vspace{-1pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{#3} & \textit{#4} \\
+    \end{tabular*}\vspace{-3pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      #1 & #2 \\
+    \end{tabular*}\vspace{-3pt}
+}
+
+\newcommand{\resumeActivityHeading}[2]{
+    \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{#2} \\
+    \end{tabular*}\vspace{-3pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-2pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape \textbf{SYED EBRAHIM J}} \\ \vspace{3pt}
+    Urappakkam, Tamil Nadu $|$ +91 8939871497 $|$ \href{mailto:syedebrahim2003@gmail.com}{syedebrahim2003@gmail.com} \\ \vspace{2pt}
+    \href{https://linkedin.com/in/syedebrahim-j}{linkedin.com/in/syedebrahim-j} $|$ \href{https://github.com/syedebrah}{github.com/syedebrahim}
+\end{center}
+
+%-----------PROFESSIONAL SUMMARY-----------
+\section{PROFESSIONAL SUMMARY}
+Results-driven Data Science graduate with hands-on experience in building production-ready AI systems, specializing in RAG applications, LLM/SLM fine-tuning, and GenAI solutions. Proficient in Python, SQL, and GenAI frameworks including LangChain, Unsloth AI, and vector databases. Proven track record of delivering measurable business impact through intelligent automation and real-time AI applications. Seeking full-time opportunities in Data Engineering and AI/ML roles to leverage technical expertise in building scalable, data-driven products.
+
+%-----------EDUCATION-----------
+\section{EDUCATION}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Madras Christian College}{Chennai, Tamil Nadu}
+      {Master of Science in Data Science $|$ CGPA: 9.2 / 10}{2024 -- 2026}
+
+    \resumeSubheading
+      {B.S.A.R Crescent University}{Chennai, Tamil Nadu}
+      {Bachelor of Computer Applications -- Data Science $|$ CGPA: 9.5 / 10}{2021 -- 2024}
+      \resumeItemListStart
+        \resumeItem{\textbf{Gold Medalist (Rank 1)} $|$ First Class with Distinction}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{TECHNICAL SKILLS}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \setlength{\itemsep}{0pt}
+  \item \textbf{Languages:} Python, SQL
+  \item \textbf{AI/ML:} Machine Learning, Deep Learning, Neural Networks, NLP, Transformers, Embeddings
+  \item \textbf{GenAI \& LLM Engineering:} LangChain, RAG Pipelines, LLM/SLM Fine-Tuning, LoRA, PEFT, Prompt Engineering, Unsloth AI
+  \item \textbf{Libraries \& Frameworks:} Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn
+  \item \textbf{Vector Databases:} FAISS, Qdrant, Typesense
+  \item \textbf{Web Technologies:} Streamlit, HTML, CSS, JavaScript
+  \item \textbf{Tools \& Platforms:} Git, GitHub, Hugging Face, Ollama, Render, Railway
+  \item \textbf{Analytics \& Productivity:} Advanced Excel (VLOOKUP, HLOOKUP, XLOOKUP, Pivot Tables), Antigravity, Claude Code
+\end{itemize}
+
+%-----------INTERNSHIP EXPERIENCE-----------
+\section{INTERNSHIP EXPERIENCE}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Five Angstrom LLP}{}
+      {Data Engineer Intern}{Dec 2025 -- Mar 2026}
+      \resumeItemListStart
+        \resumeItem{Fine-tuned \textbf{Small Language Models (SLMs)} using \textbf{Unsloth AI} and \textbf{LoRA techniques} to adapt models for academic ERP system integration, improving query response accuracy by \textbf{95\%}.}
+        \resumeItem{Developed custom training pipelines for domain-specific adaptation, reducing model inference time by \textbf{25\%} through \textbf{quantization techniques}.}
+        \resumeItem{Reduced operational costs by \textbf{50\%} through fine-tuning an \textbf{open-source model} as a cost-effective alternative to proprietary LLM APIs.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Pentagon Innovations}{}
+      {Data Analyst Intern}{May 2025 -- Jun 2025}
+      \resumeItemListStart
+        \resumeItem{Architected and deployed a production-ready real estate chatbot using \textbf{LangChain}, \textbf{Redis caching}, and \textbf{RAG architecture}, resulting in a \textbf{75\% increase} in user engagement and a \textbf{60\% reduction} in response time.}
+        \resumeItem{Implemented vector similarity search using \textbf{FAISS} for semantic document retrieval, enabling \textbf{context-aware responses} from the property listings database.}
+        \resumeItem{Conducted R\&D on \textbf{n8n automation workflows} for conversational AI patterns, optimizing internal data processing pipelines and reducing manual intervention by \textbf{50\%}.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Amphenol Omni-Connect}{}
+      {Requirement Analyst Intern}{Jan 2024 -- Feb 2024}
+      \resumeItemListStart
+        \resumeItem{Collected and analyzed \textbf{production orders} and \textbf{material requirements} across multiple manufacturing zones through structured coordination with zone supervisors.}
+        \resumeItem{Engineered structured \textbf{Excel} and \textbf{Word reports} for order verification, organizing complex production data for management review.}
+        \resumeItem{Monitored and optimized daily documentation of production orders, ensuring \textbf{accurate tracking} and \textbf{timely fulfillment} of manufacturing requirements.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{PROJECTS}
+  \resumeSubHeadingListStart
+
+    \resumeProjectHeading
+      {\textbf{AutoEncoders and Variants Applied to Dimensionality Reduction in Image Processing}}{2026}
+      \resumeItemListStart
+        \resumeItem{Built a 4-phase deep learning pipeline using \textbf{AE, VAE, DAE, and ESRGAN} to compress 512$\times$512 PETase enzyme structures into latent representations, reducing memory and processing time by \textbf{70\%} while maintaining \textbf{90\%} reconstruction accuracy.}
+        \resumeItem{Applied \textbf{Denoising Autoencoder (DAE)} to remove noise and \textbf{ESRGAN} to enhance spatial resolution; generated latent space inputs for \textbf{Latent Diffusion Model (LDM)} to produce heat-tolerant PETase variants for eco-friendly plastic recycling.}
+        \resumeItem{Trained an \textbf{ESRGAN} model to upscale heavily compressed 64$\times$64 inputs into realistic 512$\times$512 imagery, retaining \textbf{85\%} of structural details.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Multilingual Invoice Extractor --- GenAI + OCR}}{2025}
+      \resumeItemListStart
+        \resumeItem{Built a real-time parser using \textbf{Tesseract OCR} and \textbf{Gemini 2.0} to extract invoice data in Tamil, Hindi, and English.}
+        \resumeItem{Integrated with accounting systems via \textbf{Streamlit}, reducing manual data entry time by \textbf{80\%}.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{ArcLight -- Article Highlighter --- LangChain + LLM}}{2024}
+      \resumeItemListStart
+        \resumeItem{Built an AI tool using \textbf{LangChain} and \textbf{LLMs} to extract and highlight key insights from long-form articles.}
+        \resumeItem{Designed a user-friendly interface for rapid research summarization, improving content review speed.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------CERTIFICATIONS-----------
+\section{CERTIFICATIONS}
+\begin{itemize}[leftmargin=0.15in]
+    \setlength{\itemsep}{0pt}
+        \item \textbf{Foundations: Data, Data, Everywhere} -- Google
+        \item \textbf{Getting Started with Power BI} -- LinkedIn Learning
+        \item \textbf{Git Essential Training} -- LinkedIn Learning
+        \item \textbf{Introduction to Large Language Models} -- LinkedIn Learning
+        \item \textbf{LangChain: Chat with Your Data} -- DeepLearning.AI
+\end{itemize}
+
+%-----------AWARDS & HONORS-----------
+\section{AWARDS \& HONORS}
+\resumeSubHeadingListStart
+  \resumeItem{\href{https://www.linkedin.com/posts/syedebrahim-j_graduation-datascience-achievement-activity-7299309043901153280-EA4G}{\textbf{Gold Medal}} \normalfont\small\href{https://www.linkedin.com/posts/syedebrahim-j_graduation-datascience-achievement-activity-7299309043901153280-EA4G}{[View $\nearrow$]} -- University Rank 1, BCA Data Science Program, B.S.A.R Crescent University (2024)}
+  \resumeItem{\textbf{1\textsuperscript{st} Prize} -- Paper Presentation on ``Multilingual Invoice Extractor'', B.S.A.R Crescent University Tech Symposium (2025)}
+  \resumeItem{\textbf{1\textsuperscript{st} Prize} -- Paper Presentation on ``RAG model for invoice processing'', Loyola College Tech Symposium (2025)}
+  \resumeItem{\textbf{2\textsuperscript{nd} Prize} -- Technical SQL Programming Quiz, Prince College Hackathon (2024)}
+  \resumeItem{\textbf{Academic Excellence Award} -- Consistent CGPA above 9.0 throughout postgraduate programs}
+\resumeSubHeadingListEnd
+
+%-----------ACTIVITIES & LEADERSHIP-----------
+\section{ACTIVITIES \& LEADERSHIP}
+\resumeSubHeadingListStart
+
+  \resumeActivityHeading
+    {\href{https://www.linkedin.com/posts/syedebrahim-j_backonlinkedin-newrole-technicalconvenor-activity-7254854588288098305-45Cs}{Technical Convenor} \normalfont\small\href{https://www.linkedin.com/posts/syedebrahim-j_backonlinkedin-newrole-technicalconvenor-activity-7254854588288098305-45Cs}{[View $\nearrow$]} $|$ Department of Data Science, Madras Christian College}{2024 -- 2025}
+    \resumeItemListStart
+      \resumeItem{Led technical planning and execution for departmental workshops and technical events.}
+      \resumeItem{Managed backend operations for the ``Data Vista'' inter-college event with \textbf{200+ participants}.}
+      \resumeItem{Handled digital operations including event websites, registration systems, and coordination between multiple teams.}
+    \resumeItemListEnd
+
+  \resumeActivityHeading
+    {\href{https://www.linkedin.com/posts/syedebrahim-j_cdcodyssey-cdcexperience-dataengineering-activity-7461683822867296256-dNeY}{Community \& Conferences} \normalfont\small\href{https://www.linkedin.com/posts/syedebrahim-j_cdcodyssey-cdcexperience-dataengineering-activity-7461683822867296256-dNeY}{[View $\nearrow$]}}{Apr 2026}
+    \resumeItemListStart
+      \resumeItem{\href{https://www.linkedin.com/posts/syedebrahim-j_cdcodyssey-cdcexperience-dataengineering-activity-7461683822867296256-dNeY}{Attended Chennai's Largest Data \& AI Thiruvizha 2026}; active member of the Chennai Data Center community.}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+
+
+%-------------------------------------------
+\end{document}

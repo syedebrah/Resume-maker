@@ -1,0 +1,123 @@
+\documentclass[letterpaper,10.5pt]{article}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage[
+  left=1in,
+  right=1in,
+  top=0.85in,
+  bottom=0.85in,
+]{geometry}
+\usepackage{parskip}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage{microtype}
+\usepackage{everypage}
+\usepackage{ragged2e}
+
+% ---- Colors ----
+\definecolor{bordercolor}{RGB}{30, 50, 90}
+\definecolor{accentcolor}{RGB}{30, 50, 90}
+\definecolor{lightgray}{RGB}{120, 120, 120}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\setlength{\footskip}{4pt}
+\urlstyle{same}
+\setlength{\parskip}{6pt}
+\setlength{\parindent}{0pt}
+
+% ---- Page Border using TikZ (compatible method) ----
+\newcommand{\drawborder}{%
+  \begin{tikzpicture}[remember picture, overlay]
+    % Outer border
+    \draw[bordercolor, line width=2.2pt]
+      ([xshift=14pt, yshift=-14pt]current page.north west)
+      rectangle
+      ([xshift=-14pt, yshift=14pt]current page.south east);
+    % Inner border (thin double-line effect)
+    \draw[bordercolor!45, line width=0.6pt]
+      ([xshift=18pt, yshift=-18pt]current page.north west)
+      rectangle
+      ([xshift=-18pt, yshift=18pt]current page.south east);
+  \end{tikzpicture}%
+}
+\AddEverypageHook{\drawborder}
+
+% ============================================================
+%  GENERIC COVER LETTER TEMPLATE
+% ============================================================
+
+%-------------------------------------------
+\begin{document}
+
+% =========== HEADER ===========
+\begin{center}
+  {\fontsize{22}{26}\selectfont\scshape\bfseries\color{accentcolor} Syed Ebrahim J}\\[4pt]
+  \textcolor{lightgray}{\rule{0.55\textwidth}{0.4pt}}\\[4pt]
+  \small
+  Urappakkam, Tamil Nadu \enspace\textcolor{accentcolor}{$\bullet$}\enspace
+  +91 8939871497 \enspace\textcolor{accentcolor}{$\bullet$}\enspace
+  \href{mailto:syedebrahim2003@gmail.com}{syedebrahim2003@gmail.com}\\[2pt]
+  \href{https://linkedin.com/in/syedebrahim-j}{linkedin.com/in/syedebrahim-j}
+  \enspace\textcolor{accentcolor}{$\bullet$}\enspace
+  \href{https://github.com/syedebrahim}{github.com/syedebrahim}
+\end{center}
+
+\vspace{6pt}
+\textcolor{accentcolor}{\rule{\textwidth}{1pt}}
+\vspace{8pt}
+
+% =========== DATE + RECIPIENT ===========
+\begin{minipage}[t]{0.48\textwidth}
+  \raggedright
+  \textbf{Hiring Manager / Recruitment Team}\\
+  Talent Acquisition Group
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.48\textwidth}
+  \raggedleft
+  \today
+\end{minipage}
+
+\vspace{10pt}
+
+\textbf{Regarding: Application for Data Scientist / AI Engineer Positions}
+
+\vspace{8pt}
+\textcolor{accentcolor}{\rule{\textwidth}{0.4pt}}
+\vspace{8pt}
+
+% =========== BODY ===========
+Dear Hiring Manager,
+
+\justifying
+I am writing to express my strong interest in pursuing Data Scientist and AI Engineer opportunities within your organization. As an M.Sc Data Science student at Madras Christian College (CGPA: 9.2/10) and a \textbf{Gold Medalist} (9.5 CGPA, Rank 1) in my undergraduate studies at Crescent University, I bring practical expertise in \textbf{Generative AI}, \textbf{LLM/SLM engineering}, and \textbf{production-grade AI system development} --- skills I believe will bring immediate value to your technical team.
+
+In my current role as a \textbf{Data Engineer Intern at Five Angstrom LLP}, I fine-tune \textbf{Small Language Models (SLMs)} using \textbf{Unsloth AI}, \textbf{LoRA (Low-Rank Adaptation)}, and \textbf{PEFT} for domain-specific applications --- reducing inference latency by \textbf{35\%} while maintaining \textbf{98\% accuracy}. I also developed Autoencoder models that compressed high-dimensional embeddings by \textbf{60\%}, accelerating inference by \textbf{2x}. At \textbf{Pentagon Innovations}, I architected a \textbf{Retrieval-Augmented Generation (RAG)} chatbot using \textbf{LangChain} and \textbf{Redis}, delivering a \textbf{90\% increase in user engagement} and a \textbf{60\% reduction in query response time}. These roles reflect my ability to design and ship AI solutions that solve real business problems at scale.
+
+My project portfolio further demonstrates this capability. I built a \textbf{Multilingual Invoice Extractor} using \textbf{Tesseract OCR} and \textbf{Gemini 2.0} that processes \textbf{200+ invoices daily} in Tamil, Hindi, and English with \textbf{94\% accuracy} --- reducing manual entry time by \textbf{80\%} and saving \textbf{40 hours/month}. I also developed \textbf{ArcLight}, an LLM-powered article intelligence tool serving \textbf{50+ daily users} with \textbf{sub-100ms response time}. My technical stack spans \textbf{Python}, \textbf{SQL}, vector databases (\textbf{FAISS}, \textbf{Chroma}, \textbf{Qdrant}), \textbf{HuggingFace}, \textbf{PyTorch}, and cloud deployment via \textbf{FastAPI}, \textbf{Render}, and \textbf{Railway}.
+
+I am genuinely excited by the prospect of contributing to your team's innovative AI and data initiatives. I am confident I can make an immediate, meaningful contribution to your organization and would welcome the opportunity to discuss how my background and skills align with your needs.
+
+\vspace{6pt}
+
+Thank you for your time and consideration.
+
+\vspace{16pt}
+
+Warm regards,\\[10pt]
+\textbf{\color{accentcolor}SYED EBRAHIM J}\\
+\small\textcolor{lightgray}{+91 8939871497 \enspace|\enspace syedebrahim2003@gmail.com}
+
+\vspace{2pt}
+\textcolor{accentcolor}{\rule{\textwidth}{1pt}}
+
+\end{document}

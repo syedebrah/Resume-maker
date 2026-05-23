@@ -1,0 +1,67 @@
+ 234.3 | SYED EBRAHIM J
+  75.5 | Urappakkam, Tamil Nadu | +91 8939871497 | syedebrahim2003@gmail.com | linkedin.com/in/syedebrahim-j |
+ 256.2 | github.com/syedebrahim
+  36.0 | EDUCATION
+  36.0 | Madras Christian College
+ 523.5 | Chennai, TN
+  36.0 | M.Sc Data Science
+ 514.9 | 2024 – Present
+  36.1 | – Cumulative CGPA: 9.2 / 10
+  36.0 | B.S.A.R Crescent University
+ 523.5 | Chennai, TN
+  36.0 | BCA – Data Science
+ 525.9 | 2021 – 2024
+  36.1 | – CGPA: 9.5 / 10
+ 122.8 | Gold Medalist (Rank 1)
+ 246.5 | First Class with Distinction
+  36.0 | INTERNSHIP EXPERIENCE
+  36.0 | Five Angstrom LLP
+ 523.5 | Chennai, TN
+  36.0 | Data Engineer Intern
+ 496.7 | Dec 2025 – Present
+  36.1 | – Fine-tuning SLMs using Unsloth AI to adapt small language models for domain-specific tasks.
+  36.5 | – Developed Autoencoder models to compress high-dimensional data into latent space, supporting Latent Diffusion models.
+  36.0 | Pentagon Innovations
+ 523.5 | Chennai, TN
+  36.0 | Data Analyst Intern
+ 486.9 | May 2025 – Jun 2025
+  36.1 | – Architected a real estate chatbot using LangChain, Redis, and RAG, increasing user engagement by 90%.
+  36.5 | – Conducted R&D on n8n automation workflows and conversational AI, optimizing internal data processes.
+  36.0 | Congruent Solutions
+ 523.5 | Chennai, TN
+  36.0 | Software Intern
+ 488.1 | Feb 2024 – May 2024
+  36.1 | – Collaborated in Agile sprints and Scrum meetings to support frontend feature development lifecycle.
+  36.5 | – Improved delivery workflows, enhancing team adaptability and sprint completion efficiency.
+  36.0 | Amphenol Omni-Connect
+ 523.5 | Chennai, TN
+  36.0 | Analyst Intern
+ 538.0 | Jan 2024
+  36.1 | – Gathered complex business requirements across production zones and created professional documentation.
+  36.0 | PROJECTS
+  36.0 | Multilingual Invoice Extractor — GenAI + OCR
+ 557.6 | 2024
+  36.1 | – Built a real-time parser using Tesseract OCR and Gemini 2.0 to extract invoice data in Tamil, Hindi, and English.
+  36.5 | – Integrated with accounting systems via Streamlit, reducing manual data entry time by 80%.
+  36.0 | ArcLight – Article Highlighter — LangChain + LLM
+ 557.6 | 2024
+  36.1 | – Built an AI tool using LangChain and LLMs to extract and highlight key insights from long-form articles.
+  36.5 | – Designed a user-friendly interface for rapid research summarization, improving content review speed.
+  36.0 | SKILLS
+  46.8 | Languages & Databases: Python, SQL, MongoDB
+ 276.3 | Web: HTML, CSS, JavaScript
+  46.8 | AI / ML & GenAI: LangChain, RAG, LLMs, SLMs, Unsloth AI, LoRA, FAISS, Chroma, Qdrant, Gemini API, Ollama,
+  46.8 | HuggingFace
+  46.8 | Libraries & Frameworks: Pandas, NumPy, Scikit-learn, Streamlit, FastAPI, Matplotlib, Seaborn, BeautifulSoup
+  46.8 | DevOps & Tools: Git, GitHub, Render, Railway, VS Code, Jupyter, Colab, Kaggle, Power BI
+  36.0 | ACTIVITIES
+  36.0 | Technical Convenor , Dept. of Data Science, MCC
+ 525.9 | 2024 – 2025
+  36.1 | – Handled technical planning and digital operations for major departmental events and competitions.
+  36.0 | Placement Representative , Dept. of Data Science, MCC
+ 514.9 | 2025 – Present
+  36.1 | – Primary coordinator between students and placement cell, driving recruitment activities and industry interactions.
+  36.0 | ADDITIONAL
+  46.8 | Languages: Tamil (Native), English (Fluent)
+  46.8 | Awards: 1 st Prize – Paper Presentation, Loyola College;
+ 287.8 | 2 nd Prize – Technical Python Quiz, Prince College
