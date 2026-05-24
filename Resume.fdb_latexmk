@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1779513212.55933 "f:/Resume-maker/Resume.tex" "Resume.pdf" "Resume" 1779513214.50883 0
+["pdflatex"] 1779642964.30339 "f:/Resume-maker/Resume.tex" "Resume.pdf" "Resume" 1779642969.17976 0
   "C:/Users/syede/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1775826706 81116 42e978edc04ab2135d8d2c5e7065b4fe ""
   "C:/Users/syede/AppData/Local/MiKTeX/fonts/pk/ljfour/jknappen/ec/dpi600/tcrm1000.pk" 1775184683 11548 dd4d37eff190099ac36e32a5085a5ddd ""
   "C:/Users/syede/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1773732703 13327168 fba3749e58b4095cc8a15e9505a8f162 ""
@@ -83,10 +83,10 @@
   "D:/syedprogramfiles/New folder/tex/latex/tools/tabularx.sty" 1761901070 7243 a2c17f18e2c9b702b84fad03d5f9c78b ""
   "D:/syedprogramfiles/New folder/tex/latex/tools/verbatim.sty" 1761901070 7532 26d26e9d8f2ca784270d5da8ec7d102b ""
   "D:/syedprogramfiles/New folder/tex/latex/url/url.sty" 1388490452 12796 8edb7d69a20b857904dd0ea757c14ec9 ""
-  "Resume.aux" 1779513214 1184 553563f132e3e9eb51837ed7e7d4b1a9 "pdflatex"
-  "Resume.out" 1779513214 1001 15adfbea5f15e030478314fb29baeafb "pdflatex"
-  "Resume.tex" 1779513210 11919 64da209e64f80a5ac5570731d1a6503a ""
-  "f:/Resume-maker/Resume.tex" 1779513210 11919 64da209e64f80a5ac5570731d1a6503a ""
+  "Resume.aux" 1779642968 1184 553563f132e3e9eb51837ed7e7d4b1a9 "pdflatex"
+  "Resume.out" 1779642968 1001 15adfbea5f15e030478314fb29baeafb "pdflatex"
+  "Resume.tex" 1779642962 11807 f3f9151b427f898c84c6e01c95fcb854 ""
+  "f:/Resume-maker/Resume.tex" 1779642962 11807 f3f9151b427f898c84c6e01c95fcb854 ""
   (generated)
   "Resume.aux"
   "Resume.log"
